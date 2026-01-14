@@ -1,0 +1,141 @@
+import { Project, OKR } from '../types';
+
+export const mockProjects: Project[] = [
+  {
+    id: '1',
+    name: 'Mobile App Launch',
+    description: 'Launch iOS and Android apps for customer engagement',
+    department: 'Product',
+    status: 'On Track',
+    progress: 75,
+    dueDate: 'Dec 20, 2025',
+    team: ['Sarah', 'Mike', 'Alex', 'Jenny'],
+    tasks: [
+      { name: 'Complete UI/UX design', completed: true },
+      { name: 'Backend API integration', completed: true },
+      { name: 'Beta testing', completed: false },
+      { name: 'App store submission', completed: false },
+    ],
+  },
+  {
+    id: '2',
+    name: 'Q4 Marketing Campaign',
+    description: 'Multi-channel campaign for holiday season',
+    department: 'Marketing',
+    status: 'On Track',
+    progress: 60,
+    dueDate: 'Dec 15, 2025',
+    team: ['David', 'Emma', 'Tom'],
+    tasks: [
+      { name: 'Content creation', completed: true },
+      { name: 'Social media strategy', completed: true },
+      { name: 'Email campaigns', completed: false },
+      { name: 'Performance analytics', completed: false },
+    ],
+  },
+  {
+    id: '3',
+    name: 'New Hire Onboarding',
+    description: 'Revamp onboarding process for new employees',
+    department: 'HR',
+    status: 'At Risk',
+    progress: 40,
+    dueDate: 'Jan 5, 2026',
+    team: ['Lisa', 'Kevin'],
+    tasks: [
+      { name: 'Create onboarding materials', completed: true },
+      { name: 'Setup training schedule', completed: false },
+      { name: 'Assign mentors', completed: false },
+    ],
+  },
+  {
+    id: '4',
+    name: 'Infrastructure Upgrade',
+    description: 'Migrate to new cloud infrastructure',
+    department: 'Ops',
+    status: 'Blocked',
+    progress: 25,
+    dueDate: 'Jan 15, 2026',
+    team: ['Chris', 'Maria', 'Sam'],
+    tasks: [
+      { name: 'Evaluate cloud providers', completed: true },
+      { name: 'Migration plan', completed: false },
+      { name: 'Data migration', completed: false },
+      { name: 'Testing and validation', completed: false },
+    ],
+  },
+  {
+    id: '5',
+    name: 'Customer Dashboard V2',
+    description: 'Build new analytics dashboard for customers',
+    department: 'Product',
+    status: 'On Track',
+    progress: 85,
+    dueDate: 'Dec 10, 2025',
+    team: ['Rachel', 'Ben', 'Nina'],
+    tasks: [
+      { name: 'Design mockups', completed: true },
+      { name: 'Frontend development', completed: true },
+      { name: 'Data visualization', completed: true },
+      { name: 'User testing', completed: false },
+    ],
+  },
+  {
+    id: '6',
+    name: 'Cost Optimization Initiative',
+    description: 'Reduce operational costs by 15%',
+    department: 'Ops',
+    status: 'On Track',
+    progress: 55,
+    dueDate: 'Dec 31, 2025',
+    team: ['James', 'Patricia'],
+    tasks: [
+      { name: 'Audit current expenses', completed: true },
+      { name: 'Identify cost-saving opportunities', completed: true },
+      { name: 'Implement changes', completed: false },
+    ],
+  },
+];
+
+export const mockOKRs: OKR[] = [
+  {
+    id: '1',
+    objective: 'Increase Product Adoption',
+    department: 'Product',
+    keyResults: [
+      { name: 'Reach 10k active users', progress: 75 },
+      { name: 'Achieve 4.5+ app rating', progress: 60 },
+      { name: 'Launch 3 major features', progress: 67 },
+    ],
+  },
+  {
+    id: '2',
+    objective: 'Grow Brand Awareness',
+    department: 'Marketing',
+    keyResults: [
+      { name: '50k social media followers', progress: 80 },
+      { name: '20% increase in web traffic', progress: 65 },
+      { name: '100 media mentions', progress: 45 },
+    ],
+  },
+  {
+    id: '3',
+    objective: 'Build World-Class Team',
+    department: 'HR',
+    keyResults: [
+      { name: 'Hire 15 new team members', progress: 53 },
+      { name: '90%+ employee satisfaction', progress: 85 },
+      { name: 'Reduce time-to-hire by 30%', progress: 40 },
+    ],
+  },
+  {
+    id: '4',
+    objective: 'Operational Excellence',
+    department: 'Ops',
+    keyResults: [
+      { name: '99.9% uptime', progress: 95 },
+      { name: 'Reduce costs by 15%', progress: 55 },
+      { name: 'Automate 5 manual processes', progress: 60 },
+    ],
+  },
+];
